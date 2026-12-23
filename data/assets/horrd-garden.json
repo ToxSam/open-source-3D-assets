@@ -1,0 +1,562 @@
+[
+  {
+    "id": "horrd-garden-001",
+    "name": "Japanese maple",
+    "project_id": "horrd-garden",
+    "description": "A red canopy in a low training bowl.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/japanese-maple.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/japanese-maple.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "001",
+      "file_size": 12688468,
+      "external_url": "https://horrd.com/asset/universal-home-941-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 673
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 63827
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-002",
+    "name": "Lemon tree",
+    "project_id": "horrd-garden",
+    "description": "Yellow fruit and glossy leaves in terracotta.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/lemon-tree.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/lemon-tree.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "002",
+      "file_size": 8776040,
+      "external_url": "https://horrd.com/asset/universal-home-942-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 1151
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 39901
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-003",
+    "name": "Fig tree",
+    "project_id": "horrd-garden",
+    "description": "Broad lobed leaves above a clay pot.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/fig-tree.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/fig-tree.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "003",
+      "file_size": 8075716,
+      "external_url": "https://horrd.com/asset/universal-home-945-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 1218
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 57106
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-004",
+    "name": "Cypress",
+    "project_id": "horrd-garden",
+    "description": "A narrow evergreen with a tall tapered crown.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/cypress.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/cypress.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "004",
+      "file_size": 6026660,
+      "external_url": "https://horrd.com/asset/universal-home-943-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 4161
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 77953
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-005",
+    "name": "Birch",
+    "project_id": "horrd-garden",
+    "description": "A broad open crown over a white trunk.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/birch.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/birch.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "005",
+      "file_size": 10665600,
+      "external_url": "https://horrd.com/asset/universal-home-944-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 3647
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 67241
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-006",
+    "name": "Boxwood ball",
+    "project_id": "horrd-garden",
+    "description": "A sphere of clipped foliage in a square planter.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/boxwood-ball.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/boxwood-ball.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "006",
+      "file_size": 8232380,
+      "external_url": "https://horrd.com/asset/universal-home-946-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 855
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 53811
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-007",
+    "name": "Clipped hedge",
+    "project_id": "horrd-garden",
+    "description": "A trimmed hedge section for a low boundary.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/clipped-hedge.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/clipped-hedge.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "007",
+      "file_size": 8016472,
+      "external_url": "https://horrd.com/asset/universal-home-947-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 858
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 80121
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-008",
+    "name": "Bamboo screen",
+    "project_id": "horrd-garden",
+    "description": "Tall bamboo canes in a rectangular trough.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/bamboo-screen.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/bamboo-screen.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "008",
+      "file_size": 8170376,
+      "external_url": "https://horrd.com/asset/universal-home-952-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 2204
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 94202
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-009",
+    "name": "Lavender",
+    "project_id": "horrd-garden",
+    "description": "Purple flower spikes in a terracotta pot.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/lavender.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/lavender.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "009",
+      "file_size": 9639260,
+      "external_url": "https://horrd.com/asset/universal-home-948-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 440
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 81241
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-010",
+    "name": "Hydrangea shrub",
+    "project_id": "horrd-garden",
+    "description": "Clusters of pink flowers over serrated leaves.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/hydrangea-shrub.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/hydrangea-shrub.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "010",
+      "file_size": 14607984,
+      "external_url": "https://horrd.com/asset/universal-home-949-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 793
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 65285
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-011",
+    "name": "Rose bush",
+    "project_id": "horrd-garden",
+    "description": "Open red roses on branching stems.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/rose-bush.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/rose-bush.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "011",
+      "file_size": 3652508,
+      "external_url": "https://horrd.com/asset/universal-home-950-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 688
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 69751
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-012",
+    "name": "Climbing ivy",
+    "project_id": "horrd-garden",
+    "description": "A leafy vine on an open timber trellis.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/climbing-ivy.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/climbing-ivy.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "012",
+      "file_size": 4639168,
+      "external_url": "https://horrd.com/asset/universal-home-953-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 1898
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 33799
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-013",
+    "name": "Wisteria",
+    "project_id": "horrd-garden",
+    "description": "Hanging purple blooms on a trained vine.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/wisteria.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/wisteria.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "013",
+      "file_size": 10956892,
+      "external_url": "https://horrd.com/asset/universal-home-954-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 2129
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 75764
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-014",
+    "name": "Flowering jasmine",
+    "project_id": "horrd-garden",
+    "description": "A loop of white flowers over a clay pot.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/flowering-jasmine.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/flowering-jasmine.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "014",
+      "file_size": 4659568,
+      "external_url": "https://horrd.com/asset/universal-home-960-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 564
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 39386
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-015",
+    "name": "Fountain grass",
+    "project_id": "horrd-garden",
+    "description": "Fine arching blades and tan seed heads.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/fountain-grass.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/fountain-grass.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "015",
+      "file_size": 8358252,
+      "external_url": "https://horrd.com/asset/universal-home-951-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 945
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 77819
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-016",
+    "name": "Agave",
+    "project_id": "horrd-garden",
+    "description": "A radial rosette of pointed blue-green leaves.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/agave.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/agave.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "016",
+      "file_size": 2038516,
+      "external_url": "https://horrd.com/asset/universal-home-955-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 620
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 35118
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-017",
+    "name": "Hosta",
+    "project_id": "horrd-garden",
+    "description": "A low mound of green leaves with pale margins.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/hosta.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/hosta.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "017",
+      "file_size": 2553332,
+      "external_url": "https://horrd.com/asset/universal-home-956-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 395
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 69726
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-018",
+    "name": "Bird nest fern",
+    "project_id": "horrd-garden",
+    "description": "Long curved fronds in a round pale pot.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/bird-nest-fern.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/bird-nest-fern.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "018",
+      "file_size": 2775800,
+      "external_url": "https://horrd.com/asset/universal-home-957-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 461
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 54635
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-019",
+    "name": "Yucca",
+    "project_id": "horrd-garden",
+    "description": "Two crowns of pointed leaves in a dark planter.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/yucca.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/yucca.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "019",
+      "file_size": 10580920,
+      "external_url": "https://horrd.com/asset/universal-home-958-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 1463
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 50946
+        }
+      ]
+    }
+  },
+  {
+    "id": "horrd-garden-020",
+    "name": "Banana plant",
+    "project_id": "horrd-garden",
+    "description": "Wide split leaves above a buff planter.",
+    "model_file_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/models/banana-plant.glb",
+    "format": "GLB",
+    "thumbnail_url": "https://raw.githubusercontent.com/naurunnahansa/horrd-garden/b882e44291609c9f53c89a13a6f40ccdce8d161d/previews/banana-plant.webp",
+    "is_draft": false,
+    "is_public": true,
+    "created_at": "2026-12-23T02:08:00.000Z",
+    "updated_at": "2026-12-23T02:08:00.000Z",
+    "metadata": {
+      "number": "020",
+      "file_size": 2802000,
+      "external_url": "https://horrd.com/asset/universal-home-959-collection38-cc0",
+      "attributes": [
+        {
+          "trait_type": "Height (mm)",
+          "value": 1119
+        },
+        {
+          "trait_type": "Triangles",
+          "value": 35914
+        }
+      ]
+    }
+  }
+]
